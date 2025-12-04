@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('../img/cc.jpg');
+    background-size: cover;
+}
+
+.language-html {
+    width: 80%;
+}
+
+.code-block {
+    margin: 20px;
+}
+
+h1 {
+    color: rgb(63, 117, 128);
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    /* opacity: 0.7; */
+    /* display: none; */
+    visibility: hidden;
+}
+
+b {
+    visibility: visible;
+    /* display: ; */
+}
+
+pre {
+    transition: 1.5s;
+}
+
+input:checked~pre {
+    opacity: 0;
+    visibility: hidden;
+}
